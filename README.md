@@ -64,7 +64,7 @@ Codex:
 ./install.sh --codex-user --only reduce-to-facts,clear-ask,decision-brief,follow-up-draft
 ```
 
-Start with `reduce-to-facts`; it is the safest first move for dense or ambiguous context. `clear-ask`, `decision-brief`, and `follow-up-draft` turn the ledger into action, and the full set adds `brief-me`, `meeting-to-actions`, and `status-update`. `--include-templates` is optional if you also want the supporting templates. Use `--force` only when you intentionally want to replace an existing destination that differs.
+Start with `reduce-to-facts`; it is the safest first move for dense or ambiguous context. `clear-ask`, `decision-brief`, and `follow-up-draft` turn the ledger into action, and the full set adds `brief-me`, `meeting-to-actions`, `status-update`, and `open-loops`. `--include-templates` is optional if you also want the supporting templates. Use `--force` only when you intentionally want to replace an existing destination that differs.
 
 Paste messy notes, a transcript, or connected context into Claude/Cowork and ask:
 
@@ -120,6 +120,13 @@ Optional schemas and examples give you a stricter handoff layer when you want ma
 | Prepare a decision snapshot | What decision is needed? | `decision-brief` |
 | Draft the next reply | What should I say back? | `follow-up-draft` |
 | Brief others on what changed | What should others know? | `status-update` |
+| Carry obligations across sessions | What do I owe, and what am I waiting on? | `open-loops` |
+
+## Keep track of open loops (optional)
+
+Install `open-loops` with `./install.sh --codex-user --only open-loops,brief-me` (or use `--claude-user`). Paste a thread and ask for an open-loop ledger. Save the returned ledger yourself in an approved location, then supply it with the next source window. `brief-me` can use that ledger to surface outstanding obligations without changing it. Missing updates never imply completion; the skill does not monitor sources, schedule reminders, or persist state automatically.
+
+See [open-loop tracking across sessions](examples/open-loop-tracking.md) and the bundled [ledger template](skills/open-loops/OPEN_LOOPS.md).
 
 ## Operating modes
 

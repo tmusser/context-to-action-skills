@@ -20,7 +20,7 @@ Default route: `reduce-to-facts` -> `clear-ask` / `decision-brief` / `meeting-to
 - Label facts, assumptions, source gaps, stakeholder sensitivities, and uncertainty.
 - Use the smallest useful output.
 - Prefer action-oriented artifacts over long summaries.
-- Keep the seven visible skills stable unless scope is explicitly changing.
+- Keep the eight visible skills stable unless scope is explicitly changing.
 
 ## Validation commands
 

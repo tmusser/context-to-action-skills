@@ -1,0 +1,70 @@
+{
+  "sources": {
+    "M1": "I will send Maya the lift report by Friday.",
+    "M2": "I will send the budget approval. — Sam",
+    "M3": "Could you refresh the dashboard? — Jordan",
+    "T1": "The budget approval is attached; approved. — Sam",
+    "T2": "Could we move the lift report to Monday? — Jordan",
+    "T3": "I can send the dashboard refresh tomorrow.",
+    "M4": "I will send the meeting notes to Priya."
+  },
+  "prior": [
+    {
+      "id": "OL-001",
+      "status": "open",
+      "due": "Friday",
+      "anchor": "M1"
+    },
+    {
+      "id": "OL-002",
+      "status": "open",
+      "due": null,
+      "anchor": "M2"
+    },
+    {
+      "id": "OL-003",
+      "status": "unconfirmed",
+      "due": null,
+      "anchor": "M3"
+    },
+    {
+      "id": "OL-004",
+      "status": "open",
+      "due": null,
+      "anchor": "M4"
+    }
+  ],
+  "new_sources": [
+    "T1",
+    "T2",
+    "T3"
+  ],
+  "expected": [
+    {
+      "id": "OL-001",
+      "status": "open",
+      "due": "Friday",
+      "anchor": "M1"
+    },
+    {
+      "id": "OL-002",
+      "status": "resolved",
+      "due": null,
+      "anchor": "M2",
+      "change_anchor": "T1"
+    },
+    {
+      "id": "OL-003",
+      "status": "open",
+      "due": "tomorrow relative to T3",
+      "anchor": "M3",
+      "change_anchor": "T3"
+    },
+    {
+      "id": "OL-004",
+      "status": "open",
+      "due": null,
+      "anchor": "M4"
+    }
+  ]
+}
