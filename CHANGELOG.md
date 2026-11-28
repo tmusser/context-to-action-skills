@@ -4,6 +4,8 @@
 
 ### Added
 
+- `open-loops` for optional, user-owned cross-session obligation ledgers with stable IDs, evidence-backed transitions, and read-only `brief-me` handoff.
+
 - `LLM.md` as a compact agent-readable guide to the repo.
 - README front-door cleanup, including the routing table and compatibility/control matrix.
 - A clearer repo-specific `AGENTS.md`.

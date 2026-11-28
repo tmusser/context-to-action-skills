@@ -14,6 +14,8 @@ These examples show how messy workplace context becomes facts, asks, decisions, 
 | [decision-with-data.md](decision-with-data.md) | `decision-brief` | Data + notes → decision snapshot | Frames a decision with data without overstating certainty or readiness. |
 | [async-slack-clear-ask.md](async-slack-clear-ask.md) | `clear-ask` | Slack thread → async meeting → ask | Treats a Slack thread like an async meeting and names the real decision gap. |
 
+| [open-loop-tracking.md](open-loop-tracking.md) | `open-loops` | Prior ledger + new context → proposed ledger | Carries silent obligations forward and closes only with evidence. |
+
 ## Grounded JSON Fixtures
 
 Machine-validated fixtures live under `examples/fixtures/` as one-to-one pairs:

@@ -186,8 +186,8 @@ def validate_repo_identity() -> None:
             fail(f"shared-output-contract.md is missing required phrase: {phrase}")
 
     skill_dirs = sorted(p for p in SKILLS_DIR.iterdir() if p.is_dir())
-    if len(skill_dirs) != 7:
-        fail(f"expected exactly 7 skill directories, found {len(skill_dirs)}")
+    if len(skill_dirs) != 8:
+        fail(f"expected exactly 8 skill directories, found {len(skill_dirs)}")
 
     for skill_dir in skill_dirs:
         skill_file = skill_dir / "SKILL.md"
@@ -304,6 +304,8 @@ def main() -> None:
     validate_markdown_links()
     validate_fences()
     validate_stale_phrases()
+    from validate_open_loops import validate_fixtures
+    validate_fixtures()
     print("validate_repo.py passed")
 
 

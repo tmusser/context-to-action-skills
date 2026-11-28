@@ -4,7 +4,7 @@
 
 This repo is the action layer for messy workplace context.
 
-It packages seven visible skills that turn dense source into facts, asks, decisions, actions, updates, and replies while preserving uncertainty.
+It packages eight visible skills that turn dense source into facts, asks, decisions, actions, updates, and replies while preserving uncertainty.
 
 ## When to use it
 
@@ -16,13 +16,15 @@ Start with `reduce-to-facts` for dense or ambiguous source, then route the resul
 
 `reduce-to-facts` -> `clear-ask` / `decision-brief` / `meeting-to-actions` -> `follow-up-draft` / `status-update` / `brief-me`
 
+For recurring obligations, optionally pass a previous ledger and new evidence to `open-loops`, then pass its output to `brief-me`. Do not assume state storage or background monitoring.
+
 This workflow should preserve facts, assumptions, source gaps, stakeholder sensitivities, and uncertainty.
 
 ## Important files and directories
 
 - `README.md` - human-facing front door and install guidance
 - `AGENTS.md` - short repo-specific agent rules
-- `skills/` - the seven visible skills
+- `skills/` - the eight visible skills
 - `examples/` - proof examples and fixtures
 - `templates/` - shared output shapes
 - `references/` - shared contracts and source packets
@@ -48,7 +50,7 @@ git diff --check
 - Read and draft by default.
 - Do not send, publish, update tickets, create events, or mutate systems unless explicitly asked.
 - Keep pasted-context mode as the primary validated path.
-- Keep the seven visible skills stable unless scope is intentionally changing.
+- Keep the eight visible skills stable unless scope is intentionally changing.
 
 ## What counts as done
 

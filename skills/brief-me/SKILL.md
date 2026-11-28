@@ -27,6 +27,7 @@ Turn messy connected or pasted context into a short conversation-state brief the
 - Pasted notes
 - Any combination of the above
 - A `reduce-to-facts` ledger or conversation-state record
+- An optional user-supplied `open-loops` ledger
 
 ## Optional Operator Setup
 
@@ -43,6 +44,10 @@ boundaries.
 - Do not infer preferences from connected data when the user has not stated them.
 - Treat the user's current request as higher priority than profile defaults.
 - If no profile is available, use the standard output contract below.
+
+## Optional Open-Loop Handoff
+
+If the user supplies an open-loop ledger, surface outstanding items they owe, items they are waiting on, pending decisions, and source-backed deadlines. Keep stable IDs, source anchors, confidence labels, and gaps. Distinguish proposed or unconfirmed items from accepted commitments. Treat the ledger as a dated snapshot, not a live or complete view. If current source appears to change it, flag the evidence and suggest using `open-loops` to propose a revised ledger; do not silently update, close, or persist it. Missing mentions and operator compression preferences must not erase unresolved obligations. No ledger is required for an ordinary brief.
 
 ## Guardrails
 
